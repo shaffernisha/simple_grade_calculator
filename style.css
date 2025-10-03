@@ -1,0 +1,29 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background:aquamarine ;
+}
+
+.container {
+  text-align: center;
+  background: white;
+  padding: 20px 40px;
+  border-radius: 12px;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  background:teal;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+}
